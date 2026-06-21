@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smooth Scroll Sequence</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Premium Loading Screen -->
+    <div id="loader" class="loader-overlay">
+        <div class="loader-card">
+            <div class="spinner-ring"></div>
+            <div class="percentage-container">
+                <span id="load-percentage" class="percentage-text">0%</span>
+            </div>
+            <p class="status-msg">Optimizing sequence frames...</p>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-logo" id="meta-leaf-logo">
+            <div class="logo-box">
+                <svg class="leaf-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 3.5 1 9.8a7 7 0 0 1-9 8.2z"/>
+                    <path d="M9 22v-4h4"/>
+                </svg>
+            </div>
+            <span class="logo-text">MetaLeaf</span>
+        </div>
+
+        <ul class="nav-links">
+            <li><button class="nav-link active">Explore</button></li>
+            <li><button class="nav-link">Experiences</button></li>
+            <li><button class="nav-link">Technology</button></li>
+            <li><button class="nav-link">About Us</button></li>
+        </ul>
+
+        <div class="nav-action">
+            <button class="btn-get-started" id="btn-get-started">
+                <span>Get Started</span>
+                <svg class="rocket-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4.5 16.5c-1.5 1.25-2.5 3.5-2.5 3.5s2.25-1 3.5-2.5"/>
+                    <path d="M14 2s.5 2 2.5 4"/>
+                    <path d="M9 15l3-3"/>
+                    <path d="M9.5 8.5C11 7 16 3.5 21 2.5c-.5 5-4 10-5.5 11.5L12 11.5z"/>
+                    <path d="M2 22s2.5-1 4.5-3"/>
+                    <path d="M22 2s-1 2.5-3 4.5"/>
+                </svg>
+            </button>
+        </div>
+
+        <div class="nav-mobile-toggle" id="btn-mobile-toggle">
+            <svg class="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="4" y1="12" x2="20" y2="12"></line>
+                <line x1="4" y1="6" x2="20" y2="6"></line>
+                <line x1="4" y1="18" x2="20" y2="18"></line>
+            </svg>
+        </div>
+    </nav>
+
+    <!-- Mobile Drawer menu -->
+    <div id="mobile-menu" class="mobile-menu">
+        <ul class="mobile-nav-links">
+            <li><button class="mobile-nav-link active">Explore</button></li>
+            <li><button class="mobile-nav-link">Experiences</button></li>
+            <li><button class="mobile-nav-link">Technology</button></li>
+            <li><button class="mobile-nav-link">About Us</button></li>
+        </ul>
+        <button class="mobile-btn-get-started">Get Started</button>
+    </div>
+
+    <!-- Layout Overlay of Section 1 (Interactive Hero Area) -->
+    <div id="hero-layout-overlay" class="hero-overlay">
+        <!-- Giant tech background outline texts -->
+        <h1 class="bg-text-future">FUTURE</h1>
+        <h1 class="bg-text-vision">VISION</h1>
+
+        <!-- Brand Typography Card -->
+        <div class="brand-card">
+            <span class="brand-subtitle">MetaLeaf Workspace</span>
+            <h2 class="brand-title">Silent Architecture</h2>
+            <p class="brand-desc">
+                A premium desktop ecosystem utilizing high-refractivity obsidian structures and seamless resonance nodes. Designed for modern command workflows.
+            </p>
+        </div>
+
+        <!-- Floating CTA Pill Button -->
+        <div class="cta-floating-container">
+            <button class="btn-buy-now" id="hero-buy-now-floating-btn">
+                <svg class="cart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="8" cy="21" r="1"/>
+                    <circle cx="19" cy="21" r="1"/>
+                    <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/>
+                </svg>
+                <span>Buy Now $600</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Fixed Animation Canvas Container -->
+    <div class="canvas-container">
+        <canvas id="animation-canvas"></canvas>
+    </div>
+
+    <!-- High-Fidelity Premium Footer -->
+    <footer class="footer">
+        <div class="footer-status">
+            <span class="pulse-dot"></span>
+            <span class="status-code">MetaLeaf VR Core v1.94 Active</span>
+        </div>
+        <div class="footer-links">
+            <button class="footer-link">Enterprise Terms</button>
+            <button class="footer-link">Support Core</button>
+            <span class="copyright">© 2026 MetaLeaf Inc.</span>
+        </div>
+    </footer>
+
+    <!-- Scroll Track (controls the height and length of the animation) -->
+    <div id="scroll-track"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
